@@ -17,3 +17,6 @@ Tables:
 * OrderDetails (orderID, bevID, quantity)
 * Cart (cartID, beverageID, UserID, quantity, createdAt, UpdatedAt)
 * User (userID, FirstName, LastName, address, city, state, postal code, country, phone)
+
+
+
