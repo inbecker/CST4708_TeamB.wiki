@@ -10,13 +10,13 @@ Pages:
 
 
 Tables:
-* Brand (brandIDName, country, website, description)
-* Category (catID, catName)
-* Beverage (bevID, brandID, catID, description)
-* Order (orderID, orderDate, shippedDate, status, comments, userID)
-* OrderDetails (orderID, bevID, quantity)
-* Cart (cartID, beverageID, UserID, quantity, createdAt, UpdatedAt)
-* User (userID, FirstName, LastName, address, city, state, postal code, country, phone)
-
-
-
+* Beer
+* BeerCategory
+* BeerStyle
+* Brewery
+* Customer
+* CustomerEmail
+* CustomerPhoneNumber
+* OrderDetails
+* Orders
+* StateTAX
