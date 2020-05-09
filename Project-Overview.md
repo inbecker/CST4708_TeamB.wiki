@@ -13,13 +13,16 @@ Admin users will be able to enter beverages, categories and brands. They will al
 * Checkout page/Confirmation page
 
 # Tables and columns
-* Brand (brandIDName, country, website, description)
-* Category (catID, catName)
-* Beverage (bevID, brandID, catID, description)
-* Orders (orderID, orderDate, shippedDate, status, comments, userID)
-* OrderDetails (orderID, bevID, quantity)
-* Cart (cartID, beerID, UserID, quantity, createdAt, UpdatedAt)
-* Users (userID, FirstName, LastName, address, city, state, postal code, country, phone)
+* Beer
+* BeerCategory
+* BeerStyle
+* Brewery
+* Customer
+* CustomerEmail
+* CustomerPhoneNumber
+* OrderDetails
+* Orders
+* StateTAX
 
 
 
